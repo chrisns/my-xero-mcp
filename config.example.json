@@ -1,0 +1,17 @@
+{
+  "n8nUrl": "https://n8n.example.com",
+  "mcpPath": "xero",
+  "organisation": "Example Ltd",
+  "xeroTenantId": "00000000-0000-0000-0000-000000000000",
+  "credentials": {
+    "xero": {
+      "id": "n8n-credential-id",
+      "name": "Xero account"
+    },
+    "xeroExtra": null,
+    "gmail": null,
+    "googleDrive": null
+  },
+  "backendWorkflowId": "",
+  "serverWorkflowId": ""
+}

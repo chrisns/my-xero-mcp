@@ -1,0 +1,15 @@
+{
+  "name": "my-xero-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Xero MCP server that runs in n8n and uses the Xero login n8n already has",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node build.cjs",
+    "deploy": "node deploy.cjs",
+    "test": "node --test test.cjs"
+  }
+}

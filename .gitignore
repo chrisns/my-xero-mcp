@@ -1,0 +1,10 @@
+config.json
+config.*.json
+!config.example.json
+dist/
+*.workflow.json
+.env*
+.mcp.json
+.claude/
+node_modules/
+.DS_Store
